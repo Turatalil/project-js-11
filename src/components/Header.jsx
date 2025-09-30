@@ -3,7 +3,7 @@ import React from 'react'
 const Header = () => {
   return (
     <div>
-        salam
+        <h1>slama</h1>
     </div>
   )
 }
