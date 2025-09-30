@@ -5,8 +5,9 @@ import Test from './components/Test';
 function App() {
   return (
     <div className="App">
-      <Header/>
+      
       <Test/>
+      <h1>slam</h1>
     </div>
   );
 }
